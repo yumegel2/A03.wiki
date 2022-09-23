@@ -1,6 +1,3 @@
-Welcome to the A03 wiki!
-
-Glossary:
 1. **Branch:** an instruction in a computer program that can cause a computer to begin executing a different instruction sequence and thus deviate from its default behavior of executing instructions in order. 
 2. **Clone:** the process of creating an exact copy of another application program or object.
 3. **Commit:** the making of a set of tentative changes permanent, marking the end of a transaction and providing Durability to ACID transactions. 
